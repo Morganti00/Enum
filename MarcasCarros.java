@@ -1,0 +1,6 @@
+package aula_enum;
+
+public enum MarcasCarros {
+	MERCEDES_BENZ, HONDA, AUDI, BMW, TOYOTA, CHEVROLET, HAVAL, FERRARI, LAMBORGHINI, ASTON_MARTIN, KOENIGSEGG,
+
+}

@@ -1,0 +1,7 @@
+package aula_enum;
+
+public enum DisciplinasSesi {
+	MATEMÁTICA, LINGUA_PORTUGUESA, HISTÓRIA, GEOGRAFIA, BIOLOGIA, QUÍMICA, EDUCAÇÃO_FISÍCA, ARTE, INGLES, FILOSOFIA,
+	SOCIOLOGIA,
+
+}
